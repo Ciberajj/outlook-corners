@@ -1,2 +1,2 @@
 # outlook-corners
-Cortarse for Outlook html
+Corners for Outlook html
